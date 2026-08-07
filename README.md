@@ -1,4 +1,15 @@
-## Hi there 👋
+                   ## i’ll break your bones with all the love i carry. ##
+
+<img width="1198" height="701" alt="IMG_1639" src="https://github.com/user-attachments/assets/c0720868-3dcf-4c6c-8231-55b3241e8ece" />
+
+           heyloo you’ll only see this profile if you saw me on pt so yeahh…
+                                  BASIC INFO👇
+  —————————————————————————————————————————————
+
+  c + h freely, int however you’d like! call me ichii, i go by she/her and i’m straight. more info about me in my anime list link in my bio!! ^^ basic dni proshippers, bullies, dramamakers, racists, trump supporters and ppl who joke about rape. that’s about it🥹
+
+
+  <img width="1200" height="731" alt="IMG_1640" src="https://github.com/user-attachments/assets/8a9fe8b9-5fb4-46c7-b460-6df5404d8ae4" />
 
 <!--
 **ichiig1n/ichiig1n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
