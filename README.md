@@ -1,4 +1,4 @@
-                   ## i’ll break your bones with all the love i carry. ##
+                   ## i’ll break your bones with all the love i carry.
 
 <img width="1198" height="701" alt="IMG_1639" src="https://github.com/user-attachments/assets/c0720868-3dcf-4c6c-8231-55b3241e8ece" />
 
